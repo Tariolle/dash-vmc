@@ -9,7 +9,7 @@ DashVMC is an end-to-end discrete world-model agent that controls the original, 
 Training uses approximately two hours of gameplay captured at a nominal 30 FPS cadence, including less than 20 minutes of expert segments; all learning is offline, without any real-environment interaction by the agent. The decoder-free capture-to-action path sustains live control at 60 FPS on an RTX 2060.
 
 <p align="center">
-   <b>[ <a href="https://arxiv.org/abs/2609.40003">arXiv</a> | <a href="https://tariolle.github.io/dash-vmc/">Website</a> ]</b>
+   <b>[ <a href="https://arxiv.org/abs/2609.40003">arXiv</a> | <a href="https://tariolle.com/dash-vmc/">Website</a> ]</b>
 </p>
 
 <p align="center">
@@ -81,7 +81,9 @@ npm run build
 ```
 
 The export produces fixed-shape ONNX graphs for the world model, FSQ decoder,
-and optional controller under `docs/static/models/v7`. The player uses ONNX
+and optional controller under `docs/static/models/v7`, which GitHub Pages serves
+to the player on [tariolle.com/dash-vmc](https://tariolle.com/dash-vmc/#dreams).
+`npm run build` writes a standalone copy of the player to `web/dream-player/dist`. The player uses ONNX
 Runtime Web with WebGPU acceleration and a WASM fallback; all inference stays
 on the viewer's device.
 
