@@ -83,7 +83,8 @@ npm run build
 The export produces fixed-shape ONNX graphs for the world model, FSQ decoder,
 and optional controller under `docs/static/models/v7`, which GitHub Pages serves
 to the player on [tariolle.com/dash-vmc](https://tariolle.com/dash-vmc/#dreams).
-`npm run build` writes a standalone copy of the player to `web/dream-player/dist`. The player uses ONNX
+`npm run build` writes a standalone copy of the player to `web/dream-player/dist`;
+it loads the published models by default, or a local export with `?models=<url>`. The player uses ONNX
 Runtime Web with WebGPU acceleration and a WASM fallback; all inference stays
 on the viewer's device.
 
