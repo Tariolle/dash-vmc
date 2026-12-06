@@ -527,5 +527,9 @@ stage.setAttribute("aria-busy", "true");
 showPanel(loadingPanel);
 
 const modelOverride = new URLSearchParams(window.location.search).get("models");
-const modelBaseUrl = new URL(modelOverride ?? "../static/models/v7/", window.location.href).href;
+// Defaults to the published models on GitHub Pages; pass ?models=<url> to test a local export.
+const modelBaseUrl = new URL(
+  modelOverride ?? "https://tariolle.github.io/dash-vmc/static/models/v7/",
+  window.location.href,
+).href;
 send({ type: "init", modelBaseUrl });
