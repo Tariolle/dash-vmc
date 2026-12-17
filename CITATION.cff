@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, models, or results, please cite the paper."
+type: software
+title: "DashVMC: Real-Time Discrete World Model Control in Geometry Dash"
+authors:
+  - family-names: Tariolle
+    given-names: Florent
+    orcid: "https://orcid.org/0009-0007-4877-3845"
+  - family-names: Yger
+    given-names: Florian
+repository-code: "https://github.com/Tariolle/dash-vmc"
+url: "https://tariolle.com/dash-vmc/"
+doi: "10.48550/arXiv.2609.40003"
+date-released: "2026-09-30"
+license: MIT
+preferred-citation:
+  type: article
+  title: "DashVMC: Real-Time Discrete World Model Control in Geometry Dash"
+  authors:
+    - family-names: Tariolle
+      given-names: Florent
+      orcid: "https://orcid.org/0009-0007-4877-3845"
+    - family-names: Yger
+      given-names: Florian
+  doi: "10.48550/arXiv.2609.40003"
+  url: "https://arxiv.org/abs/2609.40003"
+  journal: "arXiv preprint arXiv:2609.40003"
+  year: 2026
+  month: 9
+  date-released: "2026-09-30"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2609.40003"
+      description: "arXiv DOI"
+    - type: other
+      value: "arXiv:2609.40003"
+      description: "arXiv identifier (cs.LG)"
